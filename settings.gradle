@@ -1,0 +1,19 @@
+pluginManagement {
+    repositories {
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+
+// TODO: переименуйте, когда узнаете свой вариант:
+// rootProject.name = "ivanov_v_6"
+rootProject.name = "Coffee_v_0"
+include ':app'
