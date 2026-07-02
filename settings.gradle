@@ -13,7 +13,5 @@ dependencyResolutionManagement {
     }
 }
 
-// TODO: переименуйте, когда узнаете свой вариант:
-// rootProject.name = "ivanov_v_6"
-rootProject.name = "Coffee_v_0"
+rootProject.name = "Pronkin_v_26"
 include ':app'
